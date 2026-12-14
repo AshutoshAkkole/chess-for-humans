@@ -1,0 +1,25 @@
+# Build output
+target/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Environment / secrets
+.env
+*.local.*
+.claude/settings.local.json
+
+# Python (engine worker)
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
