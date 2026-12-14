@@ -9,13 +9,15 @@ Newest first. One short entry per session: what was done, what was decided, what
 - `api/`: Spring Boot 4.2 / Java 21 skeleton (webmvc, actuator + Prometheus, JDBC, Flyway, Redis, Kafka), Maven wrapper, Dockerfile.
 - Flyway V1: `player_account`, `game` (unique provider + game id for idempotent import), `import_job` (one active job per account).
 - Kafka topics `game-import.requested`, `game-analysis.requested` + `.dlt`.
+- First commit pushed to private GitHub repo `AshutoshAkkole/chess-for-humans`.
+- Deleted the empty duplicate folder `Dev-apps/Chess for Humans`.
 - Testcontainers integration tests: 4/4 pass. Full Compose stack verified: health UP, migration applied, topics created.
 
 **Decided**
 - Spring Boot 4.2 instead of 3.x (3.5 is out of OSS support).
 
 **Next**
-- Initial commit + GitHub repo. Install JDK 21 locally (optional). Week 2: chess.com + Lichess importers.
+- Install JDK 21 locally (optional). Week 2: chess.com + Lichess importers.
 
 ## 2026-12-14 — Linked the Drive build plan
 **Done**

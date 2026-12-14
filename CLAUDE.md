@@ -53,6 +53,7 @@ Steps "plan knowledge base" and "deviation detector" are the core advantage and 
 - **Open question:** which systems does the user actually play? Start the plan knowledge base with those.
 
 ## Files
+- **GitHub:** https://github.com/AshutoshAkkole/chess-for-humans (private), branch `main`, SSH remote `origin`.
 - `RESEARCH_NOTES.md`: competitor analysis (Maia, Noctie, DecodeChess, ShashGuru, ChessGPT, Chessable), research papers, DecodeChess business estimates, cost model at $1M revenue.
 - `SESSION_LOG.md`: short dated log of what each session did and decided.
 
